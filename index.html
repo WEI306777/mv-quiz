@@ -29,7 +29,7 @@
     font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;
     padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
   }
-  main{max-width:720px;margin:0 auto;padding:20px 16px 40px}
+  main{max-width:720px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top,0px)) calc(16px + env(safe-area-inset-right,0px)) 40px calc(16px + env(safe-area-inset-left,0px))}
   button,input{font:inherit}
   button{min-height:48px;cursor:pointer}
   button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
